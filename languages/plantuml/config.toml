@@ -1,0 +1,4 @@
+name = "PlantUML"
+grammar = "plantuml"
+path_suffixes = ["puml", "plantuml", "pu", "wsd", "iuml"]
+line_comments = ["' "]

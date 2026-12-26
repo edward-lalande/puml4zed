@@ -1,0 +1,13 @@
+@startuml
+' Click the run button next to @startuml
+interface Shape {
+  +area(): float
+}
+class Circle {
+  -radius: float
+  +area(): float
+}
+class Drawing
+Shape <|.. Circle
+Drawing "1" o-- "*" Shape : contains
+@enduml

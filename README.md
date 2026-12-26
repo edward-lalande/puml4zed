@@ -27,4 +27,4 @@ Optional shortcut, in `keymap.json`:
 ## Test
 
 `./test.sh`
-# puml4zed
+

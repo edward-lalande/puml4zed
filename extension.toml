@@ -1,0 +1,12 @@
+id = "plantuml-preview"
+name = "PlantUML Preview"
+version = "0.1.0"
+schema_version = 1
+authors = ["Edward"]
+description = "PlantUML highlighting and one-click diagram preview."
+# shortcut: placeholder URL, set the real repo before publishing
+repository = "https://example.com/plantuml-preview"
+
+[grammars.plantuml]
+repository = "https://github.com/bemyak/tree-sitter-plantuml"
+rev = "45e96e04c2857ae82a268fe970f0e8177320fe42"
