@@ -4,8 +4,7 @@ version = "0.1.0"
 schema_version = 1
 authors = ["Edward"]
 description = "PlantUML highlighting and one-click diagram preview."
-# shortcut: placeholder URL, set the real repo before publishing
-repository = "https://example.com/plantuml-preview"
+repository = "https://github.com/edward-lalande/puml4zed"
 
 [grammars.plantuml]
 repository = "https://github.com/bemyak/tree-sitter-plantuml"
